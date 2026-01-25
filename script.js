@@ -1,3 +1,4 @@
+// Random User Generator - Fetches user data from API and updates the UI accordingly
 const getUserBtn = document.getElementById('getUser');
 const userCard = document.getElementById('userCard');
 const loading = document.getElementById('loading');
